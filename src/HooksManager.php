@@ -345,18 +345,18 @@ class HooksManager implements HooksInterface {
         
         if (is_object($callback)) {
             if (is_a($callback, 'Closure')) {
-                return spl_object_hash($callback);
+                return (string) spl_object_id($callback);
             }
             
             // Handle object method calls
-            return spl_object_hash($callback) . '::__invoke';
+            return spl_object_id($callback) . '::__invoke';
         }
         
         $callback = (array)$callback;
         
         if (is_object($callback[0])) {
             // Object method calls
-            return spl_object_hash($callback[0]) . '::' . $callback[1];
+            return spl_object_id($callback[0]) . '::' . $callback[1];
         } elseif (is_string($callback[0])) {
             // Static method calls
             return $callback[0] . '::' . $callback[1];

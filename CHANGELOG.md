@@ -1,5 +1,11 @@
 # Changelog
 
+## 2.1.4
+
+### Fixed
+- Replaced `spl_object_hash()` (deprecated in PHP 8.6) with `spl_object_id()` in callback ID generation
+- Added `tests/ObjectIdTest.php`
+
 ## 2.1.3
 
 ### Changed
