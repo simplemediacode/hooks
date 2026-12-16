@@ -43,7 +43,7 @@ Current version: `2.1.2`
 
 Current dependencies: none, except PHP itself.
 
-Current PHP support: `~8.0|~8.1|~8.2|~8.3|~8.4|~8.5`
+Current PHP support: `~8.0|~8.1|~8.2|~8.3|~8.4|~8.5|~8.6`
 
 The main implementation is `Simplemediacode\Hooks\HooksManager`, which implements `HooksInterface` and stores callbacks by:
 

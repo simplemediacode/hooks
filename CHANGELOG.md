@@ -1,5 +1,10 @@
 # Changelog
 
+## 2.1.3
+
+### Changed
+- Added PHP 8.6 support
+
 ## 2.1.1/2.1.2
 
 ### Fixed
